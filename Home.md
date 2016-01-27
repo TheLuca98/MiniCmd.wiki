@@ -10,7 +10,7 @@ mvn
 ```
 This will compile and install MiniCmd into your local Maven repository as well as generate the JavaDocs, which you'll be able to find in the subdirectory `target/site/apidocs`.
 
-Alternatively, you can simply download the JAR file from the **[Releases](https://github.com/TheLuca98/MiniCmd/releases)** page and import it in your IDE.
+Alternatively, you can simply download the JAR from the [Releases](https://github.com/TheLuca98/MiniCmd/releases) page and import it in your IDE.
 
 ## Use
 If you are using a Maven-based project, you need to declare MiniCmd in the `<dependencies>` section of your POM:
