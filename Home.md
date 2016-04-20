@@ -14,7 +14,7 @@ Alternatively, you can simply download the JAR from the [Releases](https://githu
 
 ## Use
 If you are using a Maven-based project, you need to declare MiniCmd in the `<dependencies>` section of your POM:
-```
+```xml
 <dependency>
   <groupId>io.github.theluca98</groupId>
   <artifactId>MiniCmd</artifactId>
@@ -25,7 +25,7 @@ You also need to include MiniCmd into the JAR of your plugin. You can use the [M
 
 ## Example
 Here's an example of a class that handles a few commands:
-```
+```java
 public class MyCommands {
 
     @Command("hello")
@@ -60,7 +60,7 @@ public class MyCommands {
 }
 ```
 To register those commands, you need to use `CommandManager`. Here's an example:
-```
+```java
 public class MyPlugin extends JavaPlugin {
 
     private CommandManager manager;
